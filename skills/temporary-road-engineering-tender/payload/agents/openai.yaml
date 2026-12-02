@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "临时道路工程招投标"
+display_name_en: "Temporary Road Engineering Tenders"
+short_description: "临时道路与施工便道招中标首页快查，按需核验工程范围，半年分析说明样本及金额口径"
+description: "检索临时道路、施工便道及进场便道工程招中标线索，区分永久道路、总包临建条款与材料租赁。默认近30天第1页，按需核验路基、路面、排水、养护及拆除恢复；分析默认近6个月并说明样本覆盖，不把关键词命中视为可投资格。"
+default_prompt: "使用 $temporary-road-engineering-tender 查询临时道路与施工便道招中标，默认全国近30天第1页，先给结果及匹配依据；按需核验项目，明确分析时默认近6个月并说明样本限制。"
+examples_zh:
+- "查询江苏近30天临时道路工程招投标，先展示第1页，区分施工便道与永久道路，并列出匹配依据和待核验项。"
+- "核验我提供的施工便道公告，整理路基、路面、排水、养护及拆除恢复范围，区分独立发包与总包内含，不补造资质和工程量。"
+- "分析临时道路工程招中标情况，未指定时间时默认近6个月，说明样本覆盖、采购人、供应商及金额口径，再考虑是否扩展历史范围。"
+examples_en:
+- "Find temporary road tenders and awards in Jiangsu from the past 30 days, starting with page one and distinguishing construction access roads from permanent roads, with matching evidence and unverified items."
+- "Check my construction access road notice for subgrade, pavement, drainage, maintenance and removal scope; distinguish separate procurement from a general contract without inventing qualifications or quantities."
+- "Analyze temporary road tenders and awards, defaulting to the past six calendar months when unspecified, disclosing sample coverage, buyers, suppliers and amount definitions before offering a longer period."
+interface:
+  display_name: "临时道路工程招投标"
+  short_description: "临时道路与施工便道招中标首页快查，按需核验工程范围，半年分析说明样本及金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $temporary-road-engineering-tender 查询临时道路与施工便道招中标，默认全国近30天第1页，先给结果及匹配依据；按需核验项目，明确分析时默认近6个月并说明样本限制。"
